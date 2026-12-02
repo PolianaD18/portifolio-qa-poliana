@@ -43,5 +43,5 @@ Continuar desenvolvendo minhas habilidades em Quality Assurance, aprofundando me
 
 ## 📫 Contato
 
-- LinkedIn: (https://www.linkedin.com/in/polianaduran/)
-- GitHub: [Adicionar link do perfil]
+- LinkedIn: https://www.linkedin.com/in/polianaduran/
+- GitHub: https://github.com/PolianaD18
