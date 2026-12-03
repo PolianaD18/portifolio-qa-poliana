@@ -1,6 +1,7 @@
 Olá mundo!!
 
 Aqui é onde estou registrando meu desenvolvimento como QA.
+
 Estou realizando testes em uma página de cadastro em sistema de homologação fictício, 
 com o intuito de praticar e aprimorar minhas habilidades como QA.
 
