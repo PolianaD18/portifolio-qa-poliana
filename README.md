@@ -1,47 +1,40 @@
-# Olá! Sou Poliana Duran 👋
+# 👩‍💻 Portfólio de QA — Poliana Duran
 
-### QA Analyst | Quality Assurance | Software Testing
+Olá! Seja bem-vindo(a) ao meu portfólio de Qualidade de Software (QA)!
 
-Bem-vindo(a) ao meu portfólio de Quality Assurance!
+Sou profissional com experiência em testes manuais de software, atuando na identificação de defeitos, elaboração de casos de teste, validação de funcionalidades e documentação de resultados.
 
-Sou profissional de QA com experiência em testes manuais de aplicações web e sistemas internos. Durante minha experiência profissional, atuei na validação de funcionalidades, identificação de falhas, elaboração de casos de teste e documentação de resultados.
-
-Este repositório reúne meus estudos e projetos práticos na área de Qualidade de Software, demonstrando minha evolução técnica e aplicação dos conceitos de QA.
+Estou em constante aprendizado, desenvolvendo minhas habilidades em Quality Assurance e buscando oportunidades na área de tecnologia.
 
 ## 🧪 Conhecimentos e habilidades
 
 - Testes manuais
 - Testes funcionais
-- Testes exploratórios
 - Testes de regressão
 - Elaboração de casos de teste
 - Identificação e documentação de bugs
-- Análise e validação de funcionalidades
-
-## 🛠️ Ferramentas e tecnologias
-
-- Git e GitHub
-- Jira (em desenvolvimento)
-- Postman (em desenvolvimento)
-- Python (em desenvolvimento)
-- Automação de testes (em desenvolvimento)
+- Análise de requisitos
+- Documentação de testes
 
 ## 📂 Projetos
 
-| Projeto | Descrição |
-|---|---|
-| Fundamentos de QA | Conceitos e processos de qualidade de software |
-| Testes Manuais | Cenários e casos de teste funcionais |
-| Relatórios de Bugs | Documentação de falhas encontradas em testes |
-| Plano de Testes | Planejamento e estratégia de testes |
-| Testes de API | Validação de requisições e respostas |
-| Automação | Estudos práticos de automação de testes |
+### Projeto 01 — Cadastro de Usuários
+
+Projeto prático de QA com foco no planejamento, execução e documentação de testes em uma funcionalidade de cadastro de usuários.
+
+**Atividades desenvolvidas:**
+- Elaboração de plano de testes.
+- Criação de casos de teste.
+- Execução de testes funcionais e negativos.
+- Identificação e documentação de bugs.
+- Reteste e testes de regressão.
+
+**Documentação:** [Acessar Projeto 01](./projeto-01-cadastro-usuarios/)
 
 ## 🎯 Objetivo profissional
 
-Continuar desenvolvendo minhas habilidades em Quality Assurance, aprofundando meus conhecimentos em testes de software e contribuindo para a entrega de aplicações confiáveis e de qualidade.
+Busco uma oportunidade como QA Júnior ou Analista de Testes Júnior, onde possa aplicar meus conhecimentos, contribuir com a qualidade dos produtos e continuar evoluindo profissionalmente.
 
-## 📫 Contato
+---
 
-- LinkedIn: https://www.linkedin.com/in/polianaduran/
-- GitHub: https://github.com/PolianaD18
+📫 **LinkedIn:** [Poliana Duran](https://www.linkedin.com/in/polianaduran/)
